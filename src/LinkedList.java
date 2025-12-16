@@ -23,4 +23,9 @@ class LinkedList<T> {
         }
         System.out.println();
     }
+    void addAtBeginning(T data) {
+        Node<T> node = new Node<>(data);
+        node.next = head;
+        head = node;
+    }
 }
