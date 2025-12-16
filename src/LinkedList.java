@@ -23,4 +23,14 @@ class LinkedList<T> {
         }
         System.out.println();
     }
+    void insertAfter(T key, T data) {
+        Node<T> temp = head;
+        while (temp != null && !temp.data.equals(key))
+            temp = temp.next;
+        if (temp != null) {
+            Node<T> node = new Node<>(data);
+            node.next = temp.next;
+            temp.next = node;
+        }
+    }
 }
