@@ -4,6 +4,7 @@ public class Main {
         list.add(56);
         list.add(30);
         list.add(70);
-        list.display();
+        boolean found = list.search(30);
+        System.out.println(found);
     }
 }
