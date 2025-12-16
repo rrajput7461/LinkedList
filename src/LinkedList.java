@@ -23,4 +23,8 @@ class LinkedList<T> {
         }
         System.out.println();
     }
+    void pop() {
+        if (head != null)
+            head = head.next;
+    }
 }

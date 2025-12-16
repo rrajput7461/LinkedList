@@ -5,5 +5,7 @@ public class Main {
         list.add(30);
         list.add(70);
         list.display();
+        list.pop();
+        list.display();
     }
 }
